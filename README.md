@@ -1,4 +1,4 @@
-# BlogBoard — Multi-Agent Blog Generator (Streamlit Edition)
+# BlogBoard — Multi-Agent Blog Generator
 
 A multi-agent AI pipeline — built with **LangGraph** + **Groq** — that autonomously
 writes, validates, and saves technical blog posts (Machine Learning, Deep Learning,
