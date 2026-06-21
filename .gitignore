@@ -1,0 +1,25 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated content (keep folder, ignore generated articles if you don't want to commit them)
+# Comment the next two lines out if you DO want to version-control generated articles.
+blogboard/data/blogs/**/*.md
+blogboard/data/blogs/**/articles.json
+
+# OS/editor
+.DS_Store
+.vscode/*
+!.vscode/settings.json
